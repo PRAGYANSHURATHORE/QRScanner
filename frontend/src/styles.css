@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f5f6fa;
+  padding: 20px;
+}
+
+.app {
+  max-width: 500px;
+  margin: auto;
+  text-align: center;
+}
+
+.scanner-box {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ccc;
+}
+
+.video {
+  width: 100%;
+  border-radius: 8px;
+  background: black;
+}
+
+.camera-select {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+}
+
+.btn-row {
+  margin-top: 15px;
+}
+
+.btn {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.start {
+  background: #27ae60;
+  color: white;
+}
+
+.stop {
+  background: #c0392b;
+  color: white;
+}
+
+.result {
+  margin-top: 20px;
+  padding: 10px;
+  background: #eaf7ff;
+  border-left: 4px solid #3498db;
+}
